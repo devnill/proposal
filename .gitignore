@@ -1,0 +1,11 @@
+.DS_Store
+
+# Python bytecode caches (any directory depth)
+__pycache__/
+*.py[cod]
+
+# Blender multilayer EXR renders (source art/*.exr).
+# 2.49 GB each -- over GitHub's 2 GB per-file Git LFS cap, and 9.3 GB of the
+# 10 GiB free quota. They are fully derived from source art/enterprise.blend;
+# see docs/regenerating-exr-renders.md to re-render them.
+*.exr
